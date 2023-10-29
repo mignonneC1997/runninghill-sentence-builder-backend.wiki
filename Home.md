@@ -29,4 +29,5 @@
 *   body-parser,
 *   mongoose,
 *   path,
-*   winston
+*   winston,
+*   jsonwebtoken
